@@ -1,0 +1,163 @@
+/* this cade is the HTML code of the site */
+<!DOCtype.html>
+<html lang="en">
+<head>
+    <title >The unknown Watcher</title>
+    <link rel="stylesheet" href="style.css">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+</head>
+<head>
+    <body>
+        <main>
+            <h1>THE UNKNOWN WATCHER</h1>
+            <p>press the links to direct :</p>
+            <section>
+               <p><a href=https://www.instagram.com/_lunar__dhruva/">click on my insta page</a>  ::The more anime updates will be here</p>
+            <video autoplay loop muted id="background-video"> 
+                <source src="THIS IS 8K ANIME (Ultra HD Anime).mp4"video/mp4">
+            </video>
+            
+            </section>
+            <section class="menu">
+                <fieldset>
+    <legend>Anime Categories below</legend>
+    <label><input type="checkbox" name="category" value="action">Action</label>
+    <label><input type="checkbox" name="category" value="romance">Romance</label>
+    <label><input type="checkbox" name="category" value="wholesome">Wholesome</label>
+    <label><input type="checkbox" name="category" value="drama">Drama</label>
+    <label><input type="checkbox" name="category" value="psychology">Psychology</label>
+</fieldset>
+                <form id="animeSearchForm" action="https://animixplay.com.mx/" method="get" target="_blank">
+                    <input type="text" placeholder="Search your anime here" name="q" required>
+                    <button type="submit">Submit</button>
+                </form>
+                </form>     
+        </section>
+        <section>
+            <hr>
+            <div class="anime-tranding">
+            <figure>
+                <img src="demon slayer poster.jpg" alt="demon slayer poster" width="150" height="200">
+                <figcaption>
+                    <a href="https://animixplay.com.mx/demon-slayer-kimetsu-no-yaiba-infinity-castle-episode-1-english-subbed/">
+                    <button type="button">
+                        click here to watch
+                    </button>
+                    </a>
+                </figcaption>
+            </figure>
+            <figure>
+                <img src="dragon ball.jpg" alt="dragon ball poster" width="150" height="200">
+                <figcaption>
+                    <a href="https://animixplay.com.mx/anime/dragon-ball-daima/">
+                    <button type="button">
+                        click here to watch
+                    </button>
+                    </a>
+                </figcaption>
+            </figure>
+            <figure>
+                <img src="solo leveling.jpg" alt="solo leveling poster" width="150" height="200">
+                <figcaption>
+                    <a href="https://animixplay.com.mx/anime/ore-dake-level-up-na-ken-season-2-arise-from-the-shadow/">
+                    <button type="button">
+                        click here to watch
+                    </button>
+                    </a>
+                </figcaption>
+            </figure>
+            <figure>
+                <img src="one piece.jpg" alt="one piece poster" width="150" height="200">
+                <figcaption>
+                    <a href="https://animixplay.com.mx/anime/one-piece/">
+                    <button type="button">
+                        click here to watch
+                    </button>
+                    </a>
+                </figcaption>
+            </figure>
+             <figure>
+                <img src="blue lock.jpg" alt="blue lock poster" width="150" height="200">
+                <figcaption>
+                    <a href="https://animixplay.com.mx/anime/blue-lock-vs-u-20-japan/">
+                    <button type="button">
+                        click here to watch
+                    </button>
+                    </a>
+                </figcaption>
+            </figure>
+             <figure>
+                <img src="DanDaDan.jpg" alt="DanDaDan poster" width="150" height="200">
+                <figcaption>
+                    <a href="https://animixplay.com.mx/anime/dandadan-2nd-season/">
+                    <button type="button">
+                        click here to watch
+                    </button>
+                    </a>
+                </figcaption>
+            </figure>
+             <figure>
+                <img src="Gachiakuta Anime Visual.jpg" alt="Gachiakuta poster" width="150" height="200">
+                <figcaption>
+                    <a href="https://animixplay.com.mx/anime/gachiakuta/">
+                    <button type="button">
+                        click here to watch
+                    </button>
+                    </a>
+                </figcaption>
+            </figure> 
+            <figure>
+                <img src="SAKAMOTO DAYS.jpg" alt="SAKAMOTO Days poster" width="150" height="200">
+                <figcaption>
+                    <a href="https://animixplay.com.mx/anime/sakamoto-days-part-2/">
+                    <button type="button">
+                        click here to watch
+                    </button>
+                    </a>
+                </figcaption>
+            </figure>
+             <figure>
+                <img src="kaiju.jpg" alt="kaiju poster" width="150" height="200">
+                <figcaption>
+                    <a href="https://animixplay.com.mx/anime/kaijuu-8-gou-2nd-season/">
+                    <button type="button">
+                        click here to watch
+                    </button>
+                    </a>
+                </figcaption>
+            </figure>
+             <figure>
+                <img src="my dress up darling.jpg" alt="my dress up darling poster" width="150" height="200">
+                <figcaption>
+                    <a href="https://animixplay.com.mx/my-dress-up-darling-season-2-episode-1-english-subbed/">
+                    <button type="button">
+                        click here to watch
+                    </button>
+                    </a>
+                </figcaption>
+            </figure>
+             <figure>
+                <img src="nukitashi4.jpg" alt="relife poster" width="150" height="200">
+                <figcaption>
+                    <a href="https://animixplay.com.mx/nukitashi-the-animation-episode-1-english-subbed/">
+                    <button type="button">
+                        click here to watch
+                    </button>
+                    </a>
+                </figcaption>
+            </figure>
+             <figure>
+                <img src="fire force.jpg" alt="fire force poster" width="150" height="200">
+                <figcaption>
+                    <a href="https://animixplay.com.mx/anime/enen-no-shouboutai-san-no-shou//">
+                    <button type="button">
+                        click here to watch
+                    </button>
+                    </a>
+                </figcaption>
+            </figure>
+            </div>
+        </section>
+        </main>
+    </body>
+</head>
